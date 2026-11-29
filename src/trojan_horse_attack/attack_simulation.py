@@ -42,7 +42,7 @@ def channel(dim, rho_n, transmitivity):
 def fock_probs(rho):
     """For a given mixed state, rho, this function retrieves the probability of each
     pure state happening, i.e. P(n)=<n|rho|n>"""
-    probs = np.real(np.diag(rho.full()))  # .full turns rho into a bidymensional array
+    probs = np.real(np.diag(rho.full()))  # .full turns rho into a bidimensional array
     probs_pos = np.clip(
         probs, 0.0, None
     )  # ensures that no matter how small prob is never <0
@@ -117,11 +117,11 @@ def circuit(components, initial_state):
 
 # this function is "not" physically true. In a real world system, we would not know
 # the distance between components (at least in the setting studied in this simulation)
-# nevertheless, for the shake of proving the simulation, one must "design" the apparatus
+# nevertheless, for the sake of proving the simulation, one must "design" the apparatus
 # and thus choose certain distances for each of the components.
 def calculate_distance(fiber_length, components):
     """
-    Calcualtes the distance travelled by each returned state
+    Calculates the distance travelled by each returned state
     """
     distances = []
     for comp in components:
@@ -148,7 +148,7 @@ def execution(
 
     """
     Second step
-    State goes trough the optical fiber to the apparatus
+    State goes through the optical fiber to the apparatus
     """
     state_after_channel = channel(n_photons, prob_state, transmitivity_fiber)
 
