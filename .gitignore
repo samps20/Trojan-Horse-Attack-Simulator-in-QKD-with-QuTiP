@@ -1,0 +1,27 @@
+# Virtual environments and generated caches
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging and build artifacts
+*.egg-info/
+build/
+dist/
+
+# Test coverage reports
+.coverage
+htmlcov/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Heavy or temporary simulation outputs (keeps result .png figures tracked)
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.mp4

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trojan-horse-attack-qkd"
+version = "0.1.0"
+description = "QuTiP simulation of a Trojan Horse Attack on QKD using photon-number statistics and reflected echoes"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "qutip",
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
