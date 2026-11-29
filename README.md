@@ -1,5 +1,5 @@
 # Trojan Horse Attack (THA) Simulator in QKD with QuTiP
-![CI](https://github.com/<user>/<repo>/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/samps20/Trojan-Horse-Attack-Simulator-in-QKD-with-QuTiP/actions/workflows/tests.yml/badge.svg)](https://github.com/samps20/Trojan-Horse-Attack-Simulator-in-QKD-with-QuTiP/actions/workflows/tests.yml)
 
 ## Abstract
 
